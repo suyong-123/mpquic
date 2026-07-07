@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # A QUIC implementation in pure Go
 
 **Please read https://multipath-quic.org/2017/12/09/artifacts-available.html to figure out how to setup the code.**
@@ -72,3 +73,7 @@ http.Client{
 ## Contributing
 
 We are always happy to welcome new contributors! We have a number of self-contained issues that are suitable for first-time contributors, they are tagged with [want-help](https://github.com/lucas-clemente/quic-go/issues?q=is%3Aopen+is%3Aissue+label%3Awant-help). If you have any questions, please feel free to reach out by opening an issue or leaving a comment.
+=======
+# mpquic
+MP-QUIC
+>>>>>>> 06ddea35d2b1e018487902217c2174d65e7ac95d
