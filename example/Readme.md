@@ -1,7 +1,10 @@
-# About the certificate
+解决遗留问题：这个repo的默认TLS证书是2017年生成的测试证书，现在已经过期9年了，所以QUIC只能跑一半，握手基本完成，但被go TLS层拦截
+**运行：**
 
-Yes, this folder contains a private key and a certificate for quic.clemente.io.
+server：cd example
 
-Unfortunately we need a valid certificate for the integration tests with Chrome and `quic_client`. No important data is served on the "real" `quic.clemente.io` (only a test page), and the MITM problem is imho negligible.
+`go run main.go -bind 0.0.0.0:7701`
 
-If you figure out a way to test with Chrome without having a cert and key here, let us now in an issue.
+client：cd example/client
+
+`go run main.go -m -f log.txt https://10.154.32.138:7701/demo/upload`
